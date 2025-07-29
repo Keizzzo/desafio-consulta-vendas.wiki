@@ -1,4 +1,5 @@
 Resumed Class Diagram Structure
 
-<img width="2104" height="1676" alt="image" src="https://github.com/user-attachments/assets/80657550-4ae9-4ab2-82ee-82a3eb8ca950" />
+<img width="2301" height="1725" alt="image" src="https://github.com/user-attachments/assets/f2308f5c-a02e-4ff2-8a05-212fe6d7de4d" />
+
 
